@@ -4,7 +4,7 @@ local TweenService = game:GetService("TweenService")
 local player = Players.LocalPlayer
 
 local GROUP_ID = 215154644959
-local GROUP_LINK = "https://www.robiox.com.py/communities/215154644959/SCRIPTBLOXIAN"
+local GROUP_LINK = "https://roblox.com.ge/communities/8125655005/"
 
 if player:IsInGroup(GROUP_ID) then return end
 
